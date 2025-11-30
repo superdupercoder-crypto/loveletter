@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body style="background:#ffe6f2; font-family:Courier New; font-size:22px; color:#b30059;">
+
+<div id="text"></div>
+
+<script>
+const message = "ever since i started talking to you again you've made me so happy and i started to have feelings for you and decided to let them out and now i can say i love you ^_^";
+let i = 0;
+
+function typeLetter() {
+    if (i < message.length) {
+        document.getElementById("text").innerHTML += message.charAt(i);
+        i++;
+        setTimeout(typeLetter, 50);
+    }
+}
+
+typeLetter();
+</script>
+
+</body>
+</html>
